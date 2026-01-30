@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Yahya Shaikh | Official</title>
+    <style>
+        :root {
+            --pure-red: #FF0000;
+            --dark-red: #660000;
+            --bg-black: #080808;
+            --card-bg: #111111;
+            --btn-bg: #181818;
+            --glow: 0 0 20px rgba(255, 0, 0, 0.4);
+        }
+
+        * {
+            box-sizing: border-box;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: var(--bg-black);
+            font-family: 'Segoe UI', Roboto, Helvetica, sans-serif;
+            color: white;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .main-container {
+            width: 100%;
+            max-width: 400px;
+            padding: 40px 20px;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .card {
+            background: var(--card-bg);
+            border: 1px solid #222;
+            border-radius: 40px;
+            padding: 40px 25px;
+            text-align: center;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.6);
+        }
+
+        /* The Main Central Logo */
+        .logo-circle {
+            width: 150px;
+            height: 150px;
+            margin: 0 auto 30px;
+            border-radius: 50%;
+            border: 2px solid var(--pure-red);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: radial-gradient(circle, #1a0000 0%, #000000 100%);
+            box-shadow: var(--glow), inset 0 0 15px rgba(255,0,0,0.2);
+        }
+
+        .logo-circle img {
+            width: 90px;
+            height: auto;
+            filter: drop-shadow(0 0 5px rgba(255,0,0,0.5));
+        }
+
+        .status-text {
+            color: var(--pure-red);
+            font-size: 11px;
+            letter-spacing: 4px;
+            font-weight: 900;
+            margin-bottom: 10px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .dot {
+            width: 8px;
+            height: 8px;
+            background: var(--pure-red);
+            border-radius: 50%;
+            box-shadow: 0 0 10px var(--pure-red);
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); opacity: 1; }
+            50% { transform: scale(1.2); opacity: 0.5; }
+            100% { transform: scale(1); opacity: 1; }
+        }
+
+        h1 {
+            font-size: 24px;
+            margin: 15px 0 5px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        .age-text {
+            font-size: 13px;
+            color: #888;
+            margin-bottom: 25px;
+            font-weight: 500;
+        }
+
+        .bio-text {
+            background: rgba(255, 255, 255, 0.04);
+            padding: 18px;
+            border-radius: 20px;
+            font-size: 14px;
+            line-height: 1.6;
+            color: #bbb;
+            margin-bottom: 30px;
+        }
+
+        .links-group {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .btn {
+            background: var(--btn-bg);
+            border: 1px solid #333;
+            color: white;
+            text-decoration: none;
+            padding: 18px;
+            border-radius: 18px;
+            font-size: 15px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .btn:active {
+            transform: scale(0.97);
+            background: var(--dark-red);
+            border-color: var(--pure-red);
+        }
+
+        /* Clear Red Footer Version */
+        .footer-clear {
+            text-align: center;
+            padding: 20px;
+            opacity: 0.8;
+        }
+
+        .line {
+            width: 50px;
+            height: 3px;
+            background: var(--pure-red);
+            margin: 0 auto 15px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px var(--pure-red);
+        }
+
+        .version {
+            font-size: 10px;
+            color: #555;
+            letter-spacing: 5px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="main-container">
+        
+        <div class="card">
+            <div class="status-text">
+                <div class="dot"></div> ACTIVE SYSTEM
+            </div>
+
+            <div class="logo-circle">
+                <img src="logo.png" alt="Yahya Logo">
+            </div>
+
+            <h1>Yahya Shaikh</h1>
+            <div class="age-text">BORN: 28 JAN 2011 | AGE: 15</div>
+
+            <div class="bio-text">
+                Welcome to my official digital space. I’m a creator sharing tricks and tech updates. Explore my socials below!
+            </div>
+
+            <div class="links-group">
+                <a href="https://t.me/yahyatech15" target="_blank" class="btn">Telegram</a>
+                <a href="https://www.instagram.com/yahyashaikh983?utm_source=qr&igsh=ampzNTMwcW5saGZq" target="_blank" class="btn">Instagram</a>
+                <a href="https://www.youtube.com/@YahyaShaikh-e2k" target="_blank" class="btn">YouTube</a>
+            </div>
+        </div>
+
+        <div class="footer-clear">
+            <div class="line"></div>
+            <div class="version">V1.0.26</div>
+        </div>
+
+    </div>
+
+</body>
+</html>
+
